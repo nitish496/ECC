@@ -2,6 +2,8 @@
   <img src="assets/hero.png" alt="ECC - the agent harness operating system" width="100%" />
 </p>
 
+> **Fork note** · This copy tracks [ECC upstream](https://github.com/affaan-m/ECC). Use upstream for releases, installation updates, and project support. The original documentation and [MIT license](LICENSE) are included below.
+
 <p align="center">
   <strong>Language:</strong>
   <a href="README.md">English</a> |
